@@ -53,8 +53,14 @@ jobs:
           chmod 600 signing/*
 
       - name: Build signed release APK
+        env:
+          VOCAL_STORE_PASSWORD: ${{ secrets.VOCAL_STORE_PASSWORD }}
         run: |
           set -euo pipefail
+          export ANDROID_JAR="${ANDROID_HOME}/platforms/android-35/android.jar"
+          export BUILD_TOOLS=$(ls -d "${ANDROID_HOME}/build-tools/35."* 2>/dev/null | sort -V | tail -n 1 || ls -d "${ANDROID_HOME}/build-tools/"* | sort -V | tail -n 1)
+          export VOCAL_KEYSTORE="$PWD/signing/vocal-studio.p12"
+          export VOCAL_KEY_ALIAS=$(keytool -list -keystore "$VOCAL_KEYSTORE" -storepass "$VOCAL_STORE_PASSWORD" | awk -F',' '/PrivateKeyEntry/{print $1; exit}')
           chmod +x scripts/build-local.sh
           ./scripts/build-local.sh
 
