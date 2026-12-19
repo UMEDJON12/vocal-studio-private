@@ -55,16 +55,8 @@ jobs:
       - name: Build signed release APK
         run: |
           set -euo pipefail
-          if [ -f gradlew ]; then
-            chmod +x gradlew
-            ./gradlew assembleRelease --build-cache --no-daemon
-          elif [ -f scripts/build.sh ]; then
-            chmod +x scripts/build.sh
-            ./scripts/build.sh
-          else
-            echo "ERROR: No gradlew or scripts/build.sh found" >&2
-            exit 1
-          fi
+          chmod +x scripts/build-local.sh
+          ./scripts/build-local.sh
 
       - name: Verify signed APK
         id: verify
