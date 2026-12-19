@@ -1,0 +1,4 @@
+Signer #1 certificate DN: CN=Vocal Studio Release, O=Vocal Studio
+Signer #1 certificate SHA-256 digest: be4be2a08e57c2b08a6b41f75a9d81cc985a3bf1bf031c43514510956fbe7175
+Signer #1 certificate SHA-1 digest: d43b3dfeab78d71ce061d50680faf2df212b6a76
+Signer #1 certificate MD5 digest: a49e8362895f18de1c9a756049c36b1c

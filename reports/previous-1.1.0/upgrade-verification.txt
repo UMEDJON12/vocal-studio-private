@@ -1,0 +1,3 @@
+PASS: matching 1.0.0 and 1.1.0 certificate SHA-256: be4be2a08e57c2b08a6b41f75a9d81cc985a3bf1bf031c43514510956fbe7175
+PASS: applicationId tj.vocalstudio; versionCode 2; versionName 1.1.0; minSdk 26; targetSdk 35; no INTERNET
+No emulator or device runtime test.

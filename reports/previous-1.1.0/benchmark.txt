@@ -1,0 +1,3 @@
+old: median 0.782 seconds for 60 seconds of audio; 11520000 bytes
+new: median 0.117 seconds for 60 seconds of audio; 11520000 bytes
+max absolute PCM difference (16-bit counts): 0

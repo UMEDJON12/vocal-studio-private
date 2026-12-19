@@ -1,0 +1,7 @@
+PASS: tj.vocalstudio, versionCode 5, versionName 1.3.1, minSdk 26, targetSdk 35
+PASS: certificate matches 1.3.0: be4be2a08e57c2b08a6b41f75a9d81cc985a3bf1bf031c43514510956fbe7175
+PASS: no INTERNET permission; no AccessibilityService declared
+PASS: APK V2/V3 signature and zipalign
+PASS: all JVM tests including LivePreviewTest
+APK SHA256: c293c2bca95fe269963ef44daa8fc231a7038769dc1250a768df09ba4251c238
+Android physical device: not tested; emulator not run. GitHub Actions: configured, not run.

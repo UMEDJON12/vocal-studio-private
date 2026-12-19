@@ -1,0 +1,3 @@
+package tj.vocalstudio;
+import java.io.*;import java.util.*;
+public class ResampleBenchmark{public static void main(String[] a)throws Exception{File src=new File(a[0]),dst=new File(a[1]);if(!src.exists())try(OutputStream o=new BufferedOutputStream(new FileOutputStream(src))){for(int i=0;i<44100*60;i++){short s=(short)(12000*Math.sin(i*2*Math.PI*1000/44100));Pcm.put(o,s);Pcm.put(o,(short)-s);}}Pcm.resample(src,dst,44100);double[] t=new double[3];for(int i=0;i<3;i++){long start=System.nanoTime();Pcm.resample(src,dst,44100);t[i]=(System.nanoTime()-start)/1e9;}Arrays.sort(t);System.out.printf(Locale.ROOT,"median %.3f seconds for 60 seconds of audio; %d bytes%n",t[1],dst.length());}}

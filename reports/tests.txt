@@ -1,0 +1,25 @@
+PASS: shift, stereo, limiter, WAV header, shifted mix
+PASS: calibration 0?999 ms, noise, outlier and quiet rejection
+PASS: reverb stereo diffusion, stable decay, finite output
+PASS: 44.1?48 kHz 20 s in 0.088 s, correct stereo, frequency and progress
+PASS: append, 25 ms crossfade, overwrite, different route shift, multiple undo, invalid take and playback-head baseline/wrap
+PASS: amplitude 300, auto gain 12.00x, compressor RMS ratio 1.585 (auto), 1.585 (manual)
+PASS: amplitude 900, auto gain 7.44x, compressor RMS ratio 1.475 (auto), 1.585 (manual)
+PASS: amplitude 3500, auto gain 1.86x, compressor RMS ratio 1.487 (auto), 1.585 (manual)
+PASS: amplitude 15000, auto gain 1.00x, compressor RMS ratio 1.107 (auto), 1.107 (manual)
+PASS: amplitude 28000, auto gain 1.00x, compressor RMS ratio 1.072 (auto), 1.072 (manual)
+PASS: bounded auto gain, makeup, silence, 300% and vocal soft limiter
+PASS: EQ HPF, room cut, presence/air
+PASS: de-esser high 0.250, low 1.000
+PASS: sidechain attenuation and recovery
+PASS: pre-delay, stereo delay, no premature echoes
+PASS: K-weighted meter -19.99 LUFS, target -13.50 LUFS
+PASS: preset 0, -13.50 LUFS, estimated -10.25 dBTP, block-identical
+PASS: preset 1, -13.50 LUFS, estimated -10.03 dBTP, block-identical
+PASS: preset 2, -13.50 LUFS, estimated -10.16 dBTP, block-identical
+PASS: preset 3, -13.50 LUFS, estimated -10.35 dBTP, block-identical
+PASS: dry preset bypass and deterministic render
+PASS: oversampled lookahead limiter
+PASS: dry samples identical; master off/on/off preserves absolute timeline; seek resets only explicitly
+PASS: DC transition max adjacent step 13 PCM, master ceiling and smooth gain/voice switches
+PASS: concurrent copy-on-write presets and all parameters, ?1000 ms shifts, 4 seconds of streamed PCM in 0.344 s (host JVM, includes thread join)

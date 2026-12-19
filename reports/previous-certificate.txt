@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Vocal Studio Release, O=Vocal Studio
+Signer #1 certificate SHA-256 digest: be4be2a08e57c2b08a6b41f75a9d81cc985a3bf1bf031c43514510956fbe7175
+Signer #1 certificate SHA-1 digest: d43b3dfeab78d71ce061d50680faf2df212b6a76
+Signer #1 certificate MD5 digest: a49e8362895f18de1c9a756049c36b1c
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: 94c89bcc8c1f91a7f793d78c41594a35406a96808e2298109e1ddcd0b032419a
+Signer #1 public key SHA-1 digest: 6f084944b22feee78b1dea1e65c4b279412a5a8d
+Signer #1 public key MD5 digest: 16ae3c7c6be8cfb7561164675544cb64

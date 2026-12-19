@@ -1,0 +1,14 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'tj.vocalstudio'
+    compileSdk 35
+    defaultConfig { applicationId 'tj.vocalstudio'; minSdk 26; targetSdk 35; versionCode 5; versionName '1.3.1' }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+    signingConfigs {
+        release {
+            def key = System.getenv('VOCAL_KEYSTORE')
+            if (key) { storeFile file(key); storePassword System.getenv('VOCAL_STORE_PASSWORD'); keyAlias System.getenv('VOCAL_KEY_ALIAS'); keyPassword System.getenv('VOCAL_KEY_PASSWORD') }
+        }
+    }
+    buildTypes { release { minifyEnabled false; signingConfig signingConfigs.release } }
+}

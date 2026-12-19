@@ -1,0 +1,4 @@
+PASS: shift, stereo, limiter, WAV header, shifted mix
+PASS: calibration 0?999 ms, noise, outlier and quiet rejection
+PASS: reverb stereo diffusion, stable decay, finite output
+PASS: 44.1?48 kHz 20 s in 0.087 s, correct stereo, frequency and progress
